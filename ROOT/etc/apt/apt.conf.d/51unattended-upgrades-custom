@@ -1,0 +1,8 @@
+// Additional repositories that are upgraded automatically, see also
+// /etc/apt/apt.conf.d/50unattended-upgrades for the default ones.
+Unattended-Upgrade::Allowed-Origins {
+    "Google LLC:stable";
+    "LP-PPA-serge-rider-dbeaver-ce:${distro_codename}";
+    "cloud-sdk:cloud-sdk";
+    "vscode stable:stable";
+};

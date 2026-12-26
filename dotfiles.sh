@@ -7,15 +7,13 @@ DOTFILES_DIR="$(dirname "$(readlink --canonicalize "$0")")"
 install_repositories() {
     local changes
 
-    local sources_src="$DOTFILES_DIR/ROOT/etc/apt/sources.list.d"
-    local sources_dst="/etc/apt/sources.list.d"
-    for file in "$sources_src"/*.sources; do
-        local filename="${file##*/}"
-        if ! cmp -s "$file" "$sources_dst/$filename"; then
-            echo "dotfiles: - $filename"
+    for file in "$DOTFILES_DIR"/ROOT/etc/apt/*/*; do
+        local target="${file#"$DOTFILES_DIR/ROOT"}"
+        if ! cmp -s "$file" "$target"; then
+            echo "dotfiles: - ${file##*/}"
             changes=true
 
-            sudo cp "$file" "$sources_dst"
+            sudo cp "$file" "$target"
         fi
     done
 
