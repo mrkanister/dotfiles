@@ -65,6 +65,11 @@ install_configurations() {
     if ! grep --fixed-strings --quiet "$include" "$HOME/.bashrc"; then
         echo -e "\n$include" >> "$HOME/.bashrc"
     fi
+
+    # The default limits truncate the history file before history.sh is read.
+    sed --in-place --follow-symlinks --regexp-extended \
+        's/^(HISTSIZE|HISTFILESIZE)=/#&/' "$HOME/.bashrc"
+
     cp --no-target-directory --recursive "$DOTFILES_DIR/HOME" "$HOME"
     . <(cat $HOME/.bashrc.d/*)
 }
