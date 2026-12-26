@@ -1,3 +1,4 @@
+aisleriot
 ares
 ausweisapp2
 blender
@@ -24,6 +25,7 @@ inkscape
 jq
 kcolorchooser
 kolourpaint
+libreoffice-l10n-de
 liferea
 ncdu
 numlockx
@@ -37,7 +39,9 @@ qrencode
 qttools5-dev-tools
 quodlibet
 shellcheck
+simple-scan
 soundconverter
+thunderbird-locale-de
 tig
 tmux
 tree
