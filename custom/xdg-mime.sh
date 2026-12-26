@@ -16,7 +16,7 @@ xdg-mime default google-chrome.desktop x-scheme-handler/http
 xdg-mime default google-chrome.desktop x-scheme-handler/https
 xdg-mime default google-chrome.desktop x-scheme-handler/mailto
 xdg-mime default org.inkscape.Inkscape.desktop image/svg+xml
-xdg-mime default vlc_vlc.desktop audio/mpeg
-xdg-mime default vlc_vlc.desktop audio/x-opus+ogg
-xdg-mime default vlc_vlc.desktop video/mpeg
-xdg-mime default vlc_vlc.desktop video/webm
+xdg-mime default vlc.desktop audio/mpeg
+xdg-mime default vlc.desktop audio/x-opus+ogg
+xdg-mime default vlc.desktop video/mpeg
+xdg-mime default vlc.desktop video/webm
