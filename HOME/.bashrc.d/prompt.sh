@@ -12,7 +12,7 @@ get_git_info() {
     if git rebase --show-current-patch > /dev/null 2>&1; then
         echo " (git:$project/<rebase in progress>)"
     else
-        branch=$(git symbolic-ref --short HEAD)
+        branch=$(git branch --show-current)
         echo " (git:$project/$branch)"
     fi
 }
