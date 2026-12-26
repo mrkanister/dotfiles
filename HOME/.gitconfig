@@ -27,7 +27,6 @@
 
 [core]
 	editor = vi
-	excludesfile = ~/.globalgitignore
 
 [fetch]
 	prune     = true
