@@ -1,0 +1,2 @@
+# YouTube needs a JavaScript runtime, but only Deno is enabled by default.
+--js-runtimes node
