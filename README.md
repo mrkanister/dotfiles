@@ -19,8 +19,8 @@ Subsequent calls to `dotfiles` will update the repository and also the
 script itself. After that, it's mostly copying configurations to `$HOME`
 and installing new software from the `software.list` file.
 
-Use `dotfiles --skip-update` to run everything again without an update,
-e.g. after an error.
+Use `dotfiles --skip-update` to run everything again without updating the
+repository, e.g. after an error or to get the latest version of `yt-dlp`.
 
 ## Compatibility
 
